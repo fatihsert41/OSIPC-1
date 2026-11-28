@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Süleyman Fatih Sert   22050111031
 """Generate synthetic text datasets D1..D5 (sizes from the assignment).
 
 Words follow a Zipf-like distribution over a 60 000-word vocabulary (a few

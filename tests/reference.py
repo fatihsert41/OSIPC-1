@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Süleyman Fatih Sert   22050111031
 """Independent reference implementation (test oracle only).
 Prints the expected output for the given files in the same format."""
 import os, re, sys

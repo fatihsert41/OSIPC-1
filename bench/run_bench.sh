@@ -1,4 +1,5 @@
 #!/bin/sh
+# Süleyman Fatih Sert   22050111031
 # Run every implementation on every dataset with N in {1,2,4,8,16},
 # REPS repetitions each, and append "impl,dataset,N,rep,ms" to the CSV.
 # Usage: sh bench/run_bench.sh [data_dir] [out.csv] [extra program options]

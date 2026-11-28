@@ -1,3 +1,5 @@
+// Süleyman Fatih Sert   22050111031
+
 # Multiprocess and Multithreaded MapReduce: Word Frequency Analysis
 
 Operating Systems 2026-2027 Fall, Homework I.

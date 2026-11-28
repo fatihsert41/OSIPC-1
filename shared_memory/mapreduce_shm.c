@@ -1,3 +1,4 @@
+// Süleyman Fatih Sert   22050111031
 /*
  * mapreduce_shm.c - multiprocess version, POSIX shared memory
  * Operating Systems 2026-2027 Fall - Homework I

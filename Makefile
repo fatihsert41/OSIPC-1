@@ -1,3 +1,4 @@
+# Süleyman Fatih Sert   22050111031
 CC      = gcc
 CFLAGS  = -O2 -Wall -Wextra -std=gnu11
 LDLIBS_SHM    = -lrt

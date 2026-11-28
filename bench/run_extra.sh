@@ -1,4 +1,5 @@
 #!/bin/sh
+# Süleyman Fatih Sert   22050111031
 # Extra experiments used in the report (median of REPS runs each):
 #  1) chunk-size sweep: D2 (100 MB), N=4, chunk = 64K .. 128M
 #  2) small file split: D1 (1 MB) with 128 KiB chunks, N = 1..16

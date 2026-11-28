@@ -1,3 +1,4 @@
+// Süleyman Fatih Sert   22050111031
 /*
  * mapreduce_pipe.c - multiprocess version, message passing (pipes)
  * Operating Systems 2026-2027 Fall - Homework I

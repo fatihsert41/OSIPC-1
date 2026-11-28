@@ -1,3 +1,4 @@
+// Süleyman Fatih Sert   22050111031
 /*
  * mapreduce_thread.c - multithreaded version (POSIX threads)
  * Operating Systems 2026-2027 Fall - Homework I

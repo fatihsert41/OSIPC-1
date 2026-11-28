@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Süleyman Fatih Sert   22050111031
 """Median execution times and speedup graphs from bench/results.csv."""
 import csv, os, statistics, sys
 from collections import defaultdict

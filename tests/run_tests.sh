@@ -1,4 +1,5 @@
 #!/bin/sh
+# Süleyman Fatih Sert   22050111031
 # Correctness tests for all three implementations.
 #  1) sample inputs vs. tests/expected_output.txt
 #  2) tiny chunk sizes (1..7 bytes) so that chunk boundaries cut every word
